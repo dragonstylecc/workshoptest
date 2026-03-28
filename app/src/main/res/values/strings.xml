@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MyApp</string>
+    <string name="welcome_title">Hello Android!</string>
+    <string name="welcome_message">使用 Cursor + Kotlin 开发</string>
+    <string name="click_count_default">点击次数：0</string>
+    <string name="click_count_format">点击次数：%d</string>
+    <string name="btn_click_me">点击我</string>
+</resources>
